@@ -1,0 +1,139 @@
+body{
+    background-color: black;
+}
+.main_div
+{
+    height: 800px;
+    width: 600px;
+    border: 2px solid white;
+    margin: 125px;
+}
+.head
+{
+    height: 250px;
+    width: 250px;
+    border: 2px solid green;
+    background-color: yellowgreen;
+    margin-left: 175px;
+    margin-top: 20px;
+    border-top-left-radius: 100px ;
+    border-top-right-radius: 100px;
+    position: absolute;
+
+}
+.leye,.reye
+{
+    height: 30px;
+    width: 40px;
+    background: red;
+    border-radius: 50%;
+}
+.eye{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+}
+
+
+.main_div:hover .head{
+  /* width: 120px;
+   rotate: 2;*/
+    animation:changehead  1s infinite  ease-in-out;
+}
+@keyframes changehead {
+    
+    0%{background-color: rgb(218, 18, 18);}   
+    25%{width: 0px;height: 0px;}
+    50%{background-color: rgb(185, 211, 15)}
+    75%{width: 25px;height: 25px;}
+    100%{background-color: rgba(63, 8, 183, 0.621)} 
+   
+   
+}
+.main_div:hover .leye
+{
+    animation: changeeye 3s infinite ease-in-out;
+}
+.main_div:hover .reye
+{
+    animation: changeeye 3s infinite ease-in-out;
+}
+@keyframes changeeye {
+    0%{background-color: yellow;}   
+    25%{width: 0px;height: 0px;}
+    50%{background-color: burlywood}
+    75%{width: 25px;height: 25px;}
+    100%{background-color: rgba(210, 197, 11, 0.621)} 
+
+}
+
+
+    .lhand
+    {
+        height: 100px;
+        width: 20px;
+        background-color: yellowgreen;
+        margin-right: 20px;
+        border-radius: 15%;
+        margin-top: 310px;
+    }
+    .rhand
+    {
+        height: 100px;
+        width: 20px;
+        background-color: yellowgreen;
+       margin-left: 20px;
+       margin-top: 310px;
+       border-radius: 15%;
+    }
+    .mid
+    {
+        height: 250px;
+        width: 250px;
+        background-color: wheat;
+        margin-top: 300px;
+        border-radius: 15%;
+        /* margin-left: 88px; */
+
+    }
+.center
+{
+    display: flex;
+    margin-left: 135px;
+    /* margin-right: 100px; */
+    border-radius: 75px;
+}
+.main_div:hover .center{
+  
+    animation:changecenter  3s infinite  ease-in-out;
+}
+@keyframes changecenter {
+    0%{transform: translateX(-20px);}
+    25%{transform: translateX(20px);}
+    50%{transform: translateX(-20px);}
+    100%{transform: translateX(20px);}
+    
+    
+   
+}
+
+ .lleg,.rleg
+    {
+        height: 100px;
+        width: 20px;
+        background-color: yellowgreen;
+        margin-right: 50px;
+        margin-top: 100px;
+    }
+    
+    
+.leg
+{
+    display: flex;
+    position: relative;
+    bottom: 100px;
+    left: 250px;
+    /* margin-right: 100px; */
+    border-radius: 75px;
+    : 50px;
+}
